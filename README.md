@@ -245,6 +245,7 @@
 | ------- |
 | [0069-sqrtx](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0069-sqrtx) |
 | [0162-find-peak-element](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0162-find-peak-element) |
+| [0374-guess-number-higher-or-lower](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0374-guess-number-higher-or-lower) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Backtracking
@@ -297,4 +298,8 @@
 |  |
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0933-number-of-recent-calls) |
+## Interactive
+|  |
+| ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
