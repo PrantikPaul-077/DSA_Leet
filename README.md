@@ -39,6 +39,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0643-maximum-average-subarray-i](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0724-find-pivot-index) |
+| [0875-koko-eating-bananas](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0875-koko-eating-bananas) |
 | [1207-unique-number-of-occurrences](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/1207-unique-number-of-occurrences) |
 | [1352-product-of-the-last-k-numbers](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/1352-product-of-the-last-k-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -248,6 +249,7 @@
 | [0069-sqrtx](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0069-sqrtx) |
 | [0162-find-peak-element](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0162-find-peak-element) |
 | [0374-guess-number-higher-or-lower](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0374-guess-number-higher-or-lower) |
+| [0875-koko-eating-bananas](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0875-koko-eating-bananas) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Backtracking
