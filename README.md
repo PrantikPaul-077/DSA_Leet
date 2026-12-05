@@ -191,6 +191,7 @@
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3498-reverse-degree-of-a-string](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
@@ -202,6 +203,7 @@
 | [2390-removing-stars-from-a-string](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2390-removing-stars-from-a-string) |
 | [3360-stone-removal-game](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Stack
 |  |
 | ------- |
@@ -213,6 +215,7 @@
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2390-removing-stars-from-a-string](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2390-removing-stars-from-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
