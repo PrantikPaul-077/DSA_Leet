@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0007-reverse-integer) |
+| [0012-integer-to-roman](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0067-add-binary) |
@@ -172,6 +173,7 @@
 ## String
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0020-valid-parentheses) |
@@ -239,6 +241,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [1207-unique-number-of-occurrences](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/1207-unique-number-of-occurrences) |
