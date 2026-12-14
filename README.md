@@ -67,6 +67,7 @@
 | [0015-3sum](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0016-3sum-closest) |
 | [0031-next-permutation](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0031-next-permutation) |
+| [0125-valid-palindrome](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0151-reverse-words-in-a-string) |
 | [0283-move-zeroes](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0344-reverse-string) |
@@ -185,6 +186,7 @@
 | [0020-valid-parentheses](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0020-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0067-add-binary) |
+| [0125-valid-palindrome](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0412-fizz-buzz) |
