@@ -83,6 +83,7 @@
 | ------- |
 | [0015-3sum](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0016-3sum-closest) |
+| [0242-valid-anagram](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0242-valid-anagram) |
 | [0455-assign-cookies](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -188,6 +189,7 @@
 | [0067-add-binary](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0151-reverse-words-in-a-string) |
+| [0242-valid-anagram](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0412-fizz-buzz) |
 | [0443-string-compression](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0443-string-compression) |
@@ -255,6 +257,7 @@
 | [0012-integer-to-roman](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0242-valid-anagram](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0242-valid-anagram) |
 | [1207-unique-number-of-occurrences](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/1207-unique-number-of-occurrences) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2215-find-the-difference-of-two-arrays) |
