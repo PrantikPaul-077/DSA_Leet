@@ -30,6 +30,7 @@
 | [0011-container-with-most-water](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0016-3sum-closest) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0031-next-permutation) |
 | [0136-single-number](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0162-find-peak-element) |
@@ -66,6 +67,7 @@
 | [0011-container-with-most-water](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0016-3sum-closest) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0031-next-permutation) |
 | [0125-valid-palindrome](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0151-reverse-words-in-a-string) |
