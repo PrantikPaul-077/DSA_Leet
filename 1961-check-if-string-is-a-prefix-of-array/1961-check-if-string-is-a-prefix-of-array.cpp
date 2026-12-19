@@ -1,15 +1,16 @@
 class Solution {
 public:
     bool isPrefixString(string s, vector<string>& words) {
-        string_view rest = s;
-        for (auto& word : words) {
-            if (!rest.starts_with(word))
-                return false;
-            rest.remove_prefix(word.size());
-            if (rest.empty())
-                return true;
-        }
+        int n = s.size(), m = words.size();
+        int i = 0, j = 0;
 
-        return false;
+        while(i < n && j < m){
+            for(int k = 0; k < words[j].size(); k++){
+                if(i >= n || s[i] != words[j][k]) return false;
+                i++;
+            }
+            j++;
+        }
+        return i == n;
     }
 };
