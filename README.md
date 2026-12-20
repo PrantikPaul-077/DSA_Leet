@@ -52,6 +52,7 @@
 | [1732-find-the-highest-altitude](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/1732-find-the-highest-altitude) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2104-sum-of-subarray-ranges) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -236,6 +237,7 @@
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2104-sum-of-subarray-ranges) |
 | [2390-removing-stars-from-a-string](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2390-removing-stars-from-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
@@ -340,4 +342,8 @@
 |  |
 | ------- |
 | [0374-guess-number-higher-or-lower](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0374-guess-number-higher-or-lower) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
