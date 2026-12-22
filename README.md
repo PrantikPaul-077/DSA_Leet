@@ -95,6 +95,7 @@
 | [1679-max-number-of-k-sum-pairs](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Database
@@ -176,6 +177,7 @@
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -214,6 +216,7 @@
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3498-reverse-degree-of-a-string](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3498-reverse-degree-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3884-first-matching-character-from-both-ends) |
@@ -270,6 +273,7 @@
 | [1679-max-number-of-k-sum-pairs](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -347,4 +351,8 @@
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2104-sum-of-subarray-ranges) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
