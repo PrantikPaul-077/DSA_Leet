@@ -355,4 +355,16 @@
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Tree
+|  |
+| ------- |
+| [0700-search-in-a-binary-search-tree](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0700-search-in-a-binary-search-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0700-search-in-a-binary-search-tree](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0700-search-in-a-binary-search-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0700-search-in-a-binary-search-tree](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0700-search-in-a-binary-search-tree) |
 <!---LeetCode Topics End-->
