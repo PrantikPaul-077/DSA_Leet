@@ -218,6 +218,7 @@
 | [2390-removing-stars-from-a-string](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2390-removing-stars-from-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3146-permutation-difference-between-two-strings](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3146-permutation-difference-between-two-strings) |
 | [3498-reverse-degree-of-a-string](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3498-reverse-degree-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -277,6 +278,7 @@
 | [1679-max-number-of-k-sum-pairs](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [3146-permutation-difference-between-two-strings](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3146-permutation-difference-between-two-strings) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Binary Indexed Tree
 |  |
