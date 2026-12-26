@@ -1,13 +1,9 @@
 class Solution {
 public:
     int getSum(int a, int b) {
-        int carry, sum;
-        while(b!=0){
-            sum = (a^b);
-            carry = (a&b) << 1;
-            a = sum;
-            b = carry;
-        }
-        return a;
+        if(b==0) return a;
+        int s=(a^b);
+        int cr=(a&b)<<1;
+        return getSum(s,cr);
     }
 };
