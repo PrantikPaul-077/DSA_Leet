@@ -13,6 +13,7 @@
 | [0070-climbing-stairs](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0070-climbing-stairs) |
 | [0089-gray-code](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0089-gray-code) |
 | [0319-bulb-switcher](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0319-bulb-switcher) |
+| [0371-sum-of-two-integers](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0371-sum-of-two-integers) |
 | [0412-fizz-buzz](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0412-fizz-buzz) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -310,6 +311,7 @@
 | [0089-gray-code](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0089-gray-code) |
 | [0136-single-number](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0136-single-number) |
 | [0338-counting-bits](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0338-counting-bits) |
+| [0371-sum-of-two-integers](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0371-sum-of-two-integers) |
 | [0389-find-the-difference](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0389-find-the-difference) |
 ## Linked List
 |  |
