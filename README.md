@@ -26,6 +26,7 @@
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3870-count-commas-in-range](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3870-count-commas-in-range) |
+| [3894-traffic-signal-color](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -225,6 +226,7 @@
 | [3561-resulting-string-after-adjacent-removals](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3983-subsequence-after-one-replacement) |
 ## Simulation
 |  |
@@ -236,6 +238,7 @@
 | [3360-stone-removal-game](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
