@@ -37,6 +37,7 @@
 | [0031-next-permutation](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0031-next-permutation) |
 | [0136-single-number](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0162-find-peak-element) |
+| [0169-majority-element](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0169-majority-element) |
 | [0238-product-of-array-except-self](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0283-move-zeroes) |
 | [0334-increasing-triplet-subsequence](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0334-increasing-triplet-subsequence) |
@@ -91,6 +92,7 @@
 | ------- |
 | [0015-3sum](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0016-3sum-closest) |
+| [0169-majority-element](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0389-find-the-difference) |
 | [0455-assign-cookies](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0455-assign-cookies) |
@@ -276,6 +278,7 @@
 | [0012-integer-to-roman](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0169-majority-element](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0389-find-the-difference) |
 | [1207-unique-number-of-occurrences](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/1207-unique-number-of-occurrences) |
@@ -368,6 +371,7 @@
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0169-majority-element) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Tree
 |  |
@@ -388,6 +392,11 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0191-number-of-1-bits) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
