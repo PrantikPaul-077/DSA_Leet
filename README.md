@@ -55,6 +55,7 @@
 | [1679-max-number-of-k-sum-pairs](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1732-find-the-highest-altitude](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/1732-find-the-highest-altitude) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2104-sum-of-subarray-ranges) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2215-find-the-difference-of-two-arrays) |
@@ -216,6 +217,7 @@
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -283,6 +285,7 @@
 | [0389-find-the-difference](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0389-find-the-difference) |
 | [1207-unique-number-of-occurrences](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/1207-unique-number-of-occurrences) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/1679-max-number-of-k-sum-pairs) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3146-permutation-difference-between-two-strings](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3146-permutation-difference-between-two-strings) |
@@ -372,6 +375,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0169-majority-element) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Tree
 |  |
