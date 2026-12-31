@@ -403,4 +403,8 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/0169-majority-element) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/PrantikPaul-077/DSA_Leet/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
